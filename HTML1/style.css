@@ -1,0 +1,108 @@
+/* BIAR NGERTI! kalian boleh coba otak atik codenya ajaa, nanti bisa liat fungsinya apa dan apus aja buat liat bedanya yaa :D */
+
+
+
+*{
+  margin: 0  /* Menghapus jarak luar default dari semua elemen */
+}
+
+header{
+  background-color: rgb(255, 96, 213);  /* Warna latar belakang header */
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  align-items: center;  /* Menyusun item secara vertikal di tengah */
+  justify-content: space-between;  /* Memberi jarak antara item secara horizontal */
+  padding: 1.5rem 10rem;  /* Jarak dalam elemen (atas-bawah 1.5rem, kiri-kanan 10rem) */
+  border-bottom: 20px solid #45b04c;  /* Garis bawah header tebal 2px warna hitam */
+}
+
+header h1{
+  font-size: 2rem;  /* Ukuran teks 2x dari ukuran default */
+  font-weight: 700;  /* Ketebalan font */
+}
+
+header p{
+  font-size: 1.5rem;  /* Ukuran teks 1.5x dari ukuran default (1.5 dikali 16px) */
+}
+
+#hero-section {
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  justify-content: space-evenly;  /* Membagi jarak sama rata antar item secara horizontal */
+  margin: 2rem auto;  /* Jarak luar elemen dan auto untuk center horizontally */
+  align-items: center;  /* Menyusun item secara vertikal di tengah */
+  max-width: 1200px;  /* Membatasi lebar maksimal section */
+  padding: 0 2rem;  /* Memberi jarak kiri-kanan */
+}
+
+#hero-section img {
+  width: 300px;  /* Lebar gambar 300 pixel */
+  height: 300px; /* Tinggi gambar 300 pixel (sama dengan lebar biar bentuknya kotak) */
+  object-fit: cover; /* Biar gambar ga gepeng/stretch */
+  border-radius: 8px; /* Bikin ujung gambar jadi bulat */
+  overflow: hidden; /* Sembunyiin bagian gambar yang keluar dari kotak */
+}
+
+#hero-section .tulisan {
+  max-width: 60%;  /* Membatasi lebar maksimal tulisan */
+}
+
+.projects{
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  flex-direction: column;  /* Mengatur arah flex menjadi vertikal */
+  justify-content: center;  /* Menyusun item ke tengah secara vertikal */
+  text-align: center;  /* Mengatur text menjadi ditengah */
+  margin: 4rem 2rem;  /* Jarak luar elemen (atas-bawah 4rem, kiri-kanan 2rem) */
+}
+
+.cards-container{
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  justify-content: center;  /* Menyusun item ke tengah secara horizontal */
+  gap: 2rem;  /* Jarak antar item dalam flex container */
+  padding: 2rem;  /* Jarak dalam elemen ke semua arah */
+}
+
+.cards-container .cards {
+  padding: 1rem;
+  max-height: 300px;  /* Tinggi maksimal card */
+  max-width: 300px;  /* Lebar maksimal card */
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  align-items: center;  /* Menyusun item secara vertikal di tengah */
+  background-color: #45b04c;  /* Warna latar belakang card */
+  border-radius: 8px;  /* Membuat sudut card melengkung */
+  overflow: hidden;  /* Menyembunyikan konten yang keluar dari container */
+}
+
+.cards-container .cards img{
+  width: 100%;  /* Lebar gambar 100% dari container */
+  height: 100%;  /* Tinggi gambar 100% dari container */
+  object-fit: cover;  /* Menyesuaikan gambar agar menutupi area tanpa distorsi */
+}
+
+aside{
+  background-color: rgb(255, 96, 213);
+  position: fixed;
+  right: 0;
+  top: 50%;
+  z-index: 999;
+  padding: 0.5rem 1rem;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+aside .logo-container{
+  display: flex;
+  flex-direction: column;
+}
+
+aside .logo-container img{
+  width: 40px;
+}
+
+
+footer {
+  display: flex;  /* Mengatur layout menjadi flexbox */
+  padding: 1.5rem 3rem;  /* Jarak dalam elemen (atas-bawah 1.5rem, kiri-kanan 3rem) */
+  border-top: 20px solid #45b04c;  /* Garis atas footer tebal 2px warna hitam */
+  align-items: center;  /* Menyusun item secara vertikal di tengah */
+  justify-content: space-between;  /* Memberi jarak antara item secara horizontal */
+  background-color: rgb(255, 96, 213);  /* Warna latar belakang footer */
+}
